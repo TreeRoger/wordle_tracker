@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Wordle Stats Tracker",
+  "version": "1.0.0",
+  "description": "Track your Wordle statistics including completion rate, favorite letters, best/worst guesses, and more!",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.nytimes.com/games/wordle/*",
+    "https://wordleunlimited.org/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.nytimes.com/games/wordle/*",
+        "https://wordleunlimited.org/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

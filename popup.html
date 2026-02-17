@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordle Stats</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Wordle Stats</h1>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value" id="gamesPlayed">0</div>
+                <div class="stat-label">Games Played</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="gamesWon">0</div>
+                <div class="stat-label">Games Won</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="completionRate">0%</div>
+                <div class="stat-label">Win Rate</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="currentStreak">0</div>
+                <div class="stat-label">Current Streak</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="maxStreak">0</div>
+                <div class="stat-label">Max Streak</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="avgGuesses">-</div>
+                <div class="stat-label">Avg Guesses</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Guess Distribution</h2>
+            <div id="guessDistribution" class="guess-distribution"></div>
+        </div>
+
+        <div class="section">
+            <h2>Favorite Letters</h2>
+            <div id="letterStats" class="letter-stats"></div>
+        </div>
+
+        <div class="section">
+            <h2>Best & Worst Guesses</h2>
+            <div class="best-worst-grid">
+                <div class="best-worst-item">
+                    <div class="label">Best Guess</div>
+                    <div class="value" id="bestGuess">-</div>
+                    <div class="subtext" id="bestGuessStats"></div>
+                </div>
+                <div class="best-worst-item">
+                    <div class="label">Worst Guess</div>
+                    <div class="value" id="worstGuess">-</div>
+                    <div class="subtext" id="worstGuessStats"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Recent Games</h2>
+            <div id="recentGames" class="recent-games"></div>
+        </div>
+
+        <div class="actions">
+            <button id="resetStatsBtn" class="btn-danger">Reset Statistics</button>
+            <button id="exportStatsBtn" class="btn-secondary">Export Stats</button>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
